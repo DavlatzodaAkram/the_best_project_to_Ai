@@ -1,0 +1,11 @@
+gradio==4.20.1
+opencv-python-headless==4.9.0.80
+Pillow==10.3.0
+pytesseract==0.3.10
+numpy==1.26.4
+tqdm==4.66.1
+transformers==4.38.2
+sentencepiece==0.2.2
+# Для CPU устанавливается отдельным индексом:
+# pip install torch==2.16.0 --index-url https://download.pytorch.org/whl/cpu
+torch==2.16.0
