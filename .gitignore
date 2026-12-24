@@ -1,8 +1,12 @@
 .venv/
 __pycache__/
 *.pyc
-models/*.traineddata
+*.log
 data/archive.db
 data/train/
+data/corpus_tgk.txt
+data/source_pdfs/
+data/*.pdf
+data/**/*.pdf
 temp_zip_files/
-*.log
+Анализ_проекта_ИИ_2026.pdf
