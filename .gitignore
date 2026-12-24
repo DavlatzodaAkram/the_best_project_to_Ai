@@ -10,3 +10,4 @@ data/*.pdf
 data/**/*.pdf
 temp_zip_files/
 Анализ_проекта_ИИ_2026.pdf
+data/examples/
